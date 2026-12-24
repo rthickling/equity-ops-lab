@@ -1,4 +1,5 @@
 {
     "python-envs.defaultEnvManager": "ms-python.python:pyenv",
-    "chat.disableAIFeatures": true
+    "chat.disableAIFeatures": true,
+    "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python"
 }
